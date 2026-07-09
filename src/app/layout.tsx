@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Cormorant_Garamond, Outfit } from "next/font/google";
+import { HotmartSalesFunnel } from "@/components/HotmartSalesFunnel";
 import "./globals.css";
 
 const cormorant = Cormorant_Garamond({
@@ -46,7 +47,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="es" className={`${cormorant.variable} ${outfit.variable}`}>
-      <body className="antialiased">{children}</body>
+      <body className="antialiased">
+        <HotmartSalesFunnel>{children}</HotmartSalesFunnel>
+      </body>
     </html>
   );
 }

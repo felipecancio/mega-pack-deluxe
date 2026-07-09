@@ -1,4 +1,4 @@
-import { CTAButton } from "../CTAButton";
+import { HotmartCTA } from "../HotmartCTA";
 import { ArtCarousel } from "../ArtCarousel";
 import { HeroArtGrid } from "../HeroArtGrid";
 import { GALLERY_IMAGES, GALLERY_IMAGES_ROW2, HERO_BADGES } from "@/lib/constants";
@@ -93,12 +93,7 @@ export function Hero() {
         <HeroArtGrid />
 
         <div className="mt-10 flex flex-col items-center">
-          <CTAButton
-            size="large"
-            className="lg:px-14 lg:py-6 lg:text-lg lg:tracking-[0.22em]"
-          >
-            Agregar a Mi Pedido
-          </CTAButton>
+          <HotmartCTA size="large" />
 
           <ul className="mt-8 grid grid-cols-2 gap-x-6 gap-y-3 text-left sm:grid-cols-2 lg:justify-items-center lg:gap-x-12 lg:gap-y-4 lg:text-center">
             {HERO_BADGES.map((badge) => (

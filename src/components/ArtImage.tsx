@@ -13,16 +13,22 @@ export function ArtImage({
   className = "",
   priority,
   loading,
+  fill,
   ...props
 }: ArtImageProps) {
   const imageSrc = src ?? `/images/${imageId}.png`;
   const imageAlt = alt ?? `Diseño premium Deluxe ${imageId ?? ""}`;
 
+  const fillClasses = fill
+    ? "absolute inset-0 h-full w-full"
+    : "";
+
   return (
     <Image
       src={imageSrc}
       alt={imageAlt}
-      className={`object-cover ${className}`}
+      fill={fill}
+      className={`object-cover ${fillClasses} ${className}`}
       priority={priority}
       loading={priority ? undefined : loading}
       quality={85}

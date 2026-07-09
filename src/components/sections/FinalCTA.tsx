@@ -1,5 +1,5 @@
 import { AnimatedSection } from "../AnimatedSection";
-import { CTAButton } from "../CTAButton";
+import { HotmartCTA } from "../HotmartCTA";
 
 export function FinalCTA() {
   return (
@@ -18,7 +18,7 @@ export function FinalCTA() {
           </p>
 
           <div className="mt-10">
-            <CTAButton size="large">Sí, Quiero Agregar el Deluxe</CTAButton>
+            <HotmartCTA size="large" />
           </div>
         </div>
       </section>

@@ -69,6 +69,33 @@
   }
 }
 
+/* Hotmart widget — oculto mas funcional */
+#hotmart-sales-funnel {
+  position: fixed !important;
+  left: -9999px !important;
+  top: -9999px !important;
+  width: 1px !important;
+  height: 1px !important;
+  overflow: hidden !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+  z-index: -9999 !important;
+  pointer-events: none !important;
+  clip: rect(0, 0, 0, 0) !important;
+  clip-path: inset(50%) !important;
+  contain: strict !important;
+}
+
+#hotmart-sales-funnel *,
+#hotmart-sales-funnel img,
+#hotmart-sales-funnel iframe {
+  max-width: 1px !important;
+  max-height: 1px !important;
+  overflow: hidden !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+}
+
 /* Hide scrollbar for carousel */
 .no-scrollbar::-webkit-scrollbar {
   display: none;

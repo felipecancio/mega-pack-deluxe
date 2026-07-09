@@ -3,7 +3,7 @@ export const CTA_URL = "#agregar";
 export const HERO_BADGES = [
   "Acceso inmediato",
   "Uso comercial",
-  "Alta resolución",
+  "+200 diseños exclusivos",
   "Actualizaciones de por vida",
 ] as const;
 
